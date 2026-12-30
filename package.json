@@ -1,0 +1,22 @@
+{
+  "name": "errante",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explorador 3D de la Tierra, los planetas y los exoplanetas, en el navegador",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "2.0.3",
+    "astronomy-engine": "2.1.19",
+    "pbf": "4.0.2",
+    "satellite.js": "6.0.2",
+    "three": "0.180.0",
+    "world-countries": "5.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
